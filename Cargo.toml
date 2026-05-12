@@ -1,0 +1,16 @@
+[package]
+name = "cindy-feed"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+atom_syndication = "0.12"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+pulldown-cmark = "0.12"
+reqwest = { version = "0.12", features = ["json"] }
+rss = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
